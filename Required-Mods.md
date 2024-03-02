@@ -1,4 +1,4 @@
-**Please Note:** Any changes made to the modpack (such as replacing a mod or deleting it) will be announced on our discord and be edited on Dropbox. However, newly added mods <u>NOT<u> be included in the modpack, and will instead be included on this page,
+**Please Note:** Any changes made to the modpack (such as replacing a mod or deleting it) will be announced on our discord and be edited on Dropbox. However, newly added mods <u>NOT</u> be included in the modpack, and will instead be included on this page.
 
 ## [Complete ModPack](https://www.dropbox.com/scl/fo/ffw85cbri8qoed2bhnkl3/h?rlkey=prf9qlvalppni4x2cbllsjiyo&dl=0)
 ## Individual Mods
